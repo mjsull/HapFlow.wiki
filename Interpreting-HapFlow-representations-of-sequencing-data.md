@@ -1,0 +1,4 @@
+![Sequencing data as flows](http://mjsull.github.io/HapFlow/images/intro.png)
+**Interpreting HapFlow representations of sequencing data** 
+
+HapFlow determines the variant profiles of all reads. It then creates a flow for each unique variant profile. Each flow represents a read or reads with that variant profile. Width of the flow indicates the proportion of reads with the profile. Black vertical lines indicate variants and position of the flow in the Y axis indicates which variant is present at that position in the flow. Direction of the arrow indicates the direction of the reads from which the flow was created.

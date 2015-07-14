@@ -8,4 +8,4 @@ HapFlow is a python application for visualising haplotypes present in sequencing
 
 ![Mixed strain Chlamydia infection](http://mjsull.github.io/HapFlow/images/hapflow.png)
 
-**HapFlow representation of Illumina reads from a mixed-strain Chlamydia infection.
+**HapFlow representation of Illumina reads from a mixed-strain Chlamydia infection.**

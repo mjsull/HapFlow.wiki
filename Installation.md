@@ -1,6 +1,6 @@
 ## Binaries
 
-Windows, OSX and GNU/Linux executables are available from the HapFlow website (mjsull.github.io/HapFlow). If these do not work on your computer please let us know. HapFlow can also be run as a python application.
+Windows, OSX and GNU/Linux executables are available from the [HapFlow website](http://mjsull.github.io/HapFlow/files.html). If these do not work on your computer please let us know. HapFlow can also be run as a python application.
 
 ### Windows
 pysam does not currently work on Windows, the Windows version of HapFlow can be used for visualisation only. We recommend using OSX or Linux to build the flow file. A command-line option is provided to allow flow files to be created remotely.

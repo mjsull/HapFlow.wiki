@@ -12,6 +12,6 @@ HapFlow will also need to be changed to an executable file to run. To do this op
 Linux
 HapFlow may needed to changed to an executable file to run. To do this in Ubuntu right-click on the downloaded file and then click "Properties". Select "Allow executing file as program." HapFlow should now run by double-clicking on the exectuable. Alternatively go to the console and type "sudo chmod +x " and then type the full path to the HapFlow binary. 
 
-## 2.2 Running from source / Command-line
+## Running from source
 
 Ensure pysam version 0.8.1 and Tkinter are installed. If you wish to create SVG images of hapflow canvassvg must also be installed. Both pysam and canvassvg are pip install-able. Then download HapFlow.py and run as a python application.

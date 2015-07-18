@@ -14,4 +14,4 @@ HapFlow may needed to changed to an executable file to run. To do this in Ubuntu
 
 ## Running from source
 
-Ensure pysam version 0.8.1 and Tkinter are installed. If you wish to create SVG images of hapflow canvassvg must also be installed. Both pysam and canvassvg are pip install-able. Then download HapFlow.py and run as a python application.
+Ensure pysam version 0.8.1 and Tkinter are installed. If you wish to create SVG images of HapFlow canvassvg must also be installed. Both pysam and canvassvg are pip install-able. Then download HapFlow.py and run as a python application.

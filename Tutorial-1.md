@@ -11,7 +11,7 @@ This tutorial will let you explore a premade flow file and show you how to separ
 7. Left click on a Flow to highlight the flow, right click to bring up options relating to the flow.
 8. Go to the variant at base 363,350 by selecting tools -> goto base and typing in 363350
 
-**OSX and GNU/Linux only**
+  **OSX and GNU/Linux only**
 
 9. Define OTU 1 by double clicking variants along the top and middle rows.
 10. Define OTU 2 by selecting tools-> Select OTU -> 2 and then double clicking variants along the top and middle rows.

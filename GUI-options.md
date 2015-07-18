@@ -70,7 +70,7 @@ Links to the HapFlow wiki.
 
 Citation information.
 
-## CONTEXT MENUS
+## Context Menus
 
 Right clicking on a flow will bring up a variety of options.
 

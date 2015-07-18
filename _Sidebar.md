@@ -12,3 +12,4 @@
 6. [GUI options](https://github.com/mjsull/HapFlow/wiki/GUI-options)
 7. [Command line](https://github.com/mjsull/HapFlow/wiki/Creating-flow-files-from-the-command-line)
 8. [Flow file format](https://github.com/mjsull/HapFlow/wiki/Flow-file-format)
+9. [FAQ](https://github.com/mjsull/HapFlow/wiki/FAQ)

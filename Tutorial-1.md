@@ -20,4 +20,4 @@ This tutorial will let you explore a premade flow file and show you how to separ
   ![Chlamydia sample with selected OTUs ](http://mjsull.github.io/HapFlow/images/hapflow_ex1.png)
   **Chlamydia sample with selected OTUs**
 
-12. Write OTUs to BAM by selecting tools -> Write OTUs and then choosing the downloaded BAM file and defining a prefix for output file. Files will be written to prefix.1.bam prefix.2.bam and prefix.3.bamÃÂ
+12. Write OTUs to BAM by selecting tools -> Write OTUs and then choosing the downloaded BAM file and defining a prefix for output file. Files will be written to prefix.1.bam prefix.2.bam and prefix.3.bam

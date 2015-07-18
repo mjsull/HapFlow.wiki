@@ -1,8 +1,8 @@
 The flow format consists of one of each of these lines
 
-**'C <chromosome_name>'**
+**'C \<chromosome_name>'**
 
-chromosome\_name - the name of the chromosome reads are aligned to
+chromosome_name - the name of the chromosome reads are aligned to
 
 **'I <max_var> <depth_count_3_4> <depth_count>'**
 

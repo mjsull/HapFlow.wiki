@@ -1,4 +1,4 @@
-## 5.1        TUTORIAL 1: Real data from mixed-strain infection of Koala.
+## TUTORIAL 1: Real data from mixed-strain infection of Koala.
 
 This tutorial will let you explore a premade flow file and show you how to separate reads into two operational taxonomic units. In the interest of keeping the example files small only reads aligned to bases 360,000..380,000 were used. This tutorial assumes you have downloaded and extracted tutorial1.zip from the HapFlow website.
 

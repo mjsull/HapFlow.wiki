@@ -16,3 +16,6 @@ This tutorial will let you explore a premade flow file and show you how to separ
 9. Define OTU 1 by double clicking variants along the top and middle rows.
 10. Define OTU 2 by selecting tools-> Select OTU -> 2 and then double clicking variants along the top and middle rows.
 11. Define OTU 3 by selecting tools-> Select OTU -> 3 and then double clicking positions of the flow with an erroneous base.
+
+  ![Chlamydia sample with selected OTUs ](http://mjsull.github.io/HapFlow/images/hapflow_ex1.png)
+  **Chlamydia sample with selected OTUs**

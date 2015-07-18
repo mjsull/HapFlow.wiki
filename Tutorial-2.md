@@ -2,7 +2,8 @@ This tutorial will cover the approach for generating BAM and VCF for read data c
 
 1. The BAM file can be created by aligning the simulated Illumina reads against the reference genome, _C. pecorum_ W37 using BWA and Samtools.ÃÂ
 
-  ```% bwa index Cpecorum\_W37.fasta
+  ```
+  % bwa index Cpecorum\_W37.fasta
 
   % bwa aln Cpecorum\_W73.fasta mixed\_3strains\_R1.fastq > read1.sai
 
@@ -16,7 +17,8 @@ This tutorial will cover the approach for generating BAM and VCF for read data c
 
   % samtools sort mixed\_3strains\_bwa.bam mixed\_3strains\_bwa.sorted
 
-  % samtools index mixed\_3strains\_bwa.sorted.bam```
+  % samtools index mixed\_3strains\_bwa.sorted.bam
+  ```
 
 1. 2)The VCF file can be created using FreebayesÃÂ
 

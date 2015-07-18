@@ -1,5 +1,3 @@
-## Comand-line overview
-
 Flow files can be created from the command-line using the following command.
 
 ```

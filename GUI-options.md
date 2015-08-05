@@ -6,7 +6,7 @@ Selecting "create flow file" will open a menu that allows you to create a Flow f
 
 ### Change max. variants
 
-Change the maximum number of variants shown. Flow file must be reloaded after selecting this option. Default is 2 max. variants (3 rows: 2 variants + 1 error).
+Change the maximum number of variants shown. Flow file must be reloaded after selecting this option. Default is 2 max. variants (3 rows: 2 variants + 1 error). Variants above the max. variants value will be treated as errors. (i.e. If max. variants is set to 2 and a site has 3 alleles the third most common allele will be grouped with the errors).
 
 ### Load Flows
 

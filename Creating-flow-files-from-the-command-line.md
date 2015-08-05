@@ -15,7 +15,7 @@ To view a created flow file from the commmand line run:
 
 optional arguments:
 ```
-  -h, --help            show this help message and exit
+  -h, --help            show a help message and exit
   -r REFERENCE, --reference REFERENCE
                         Only create flow file from this reference.
   -r_min REF_MIN, --ref_min REF_MIN

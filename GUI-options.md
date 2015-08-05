@@ -6,7 +6,7 @@ Selecting "create flow file" will open a menu that allows you to create a Flow f
 
 ### Change max. variants
 
-Change the maximum number of variants shown. Flow file must be reloaded after selecting this option. Default is 2 max. variants (3 rows – 2 variants + 1 error).
+Change the maximum number of variants shown. Flow file must be reloaded after selecting this option. Default is 2 max. variants (3 rows: 2 variants + 1 error).
 
 ### Load Flows
 

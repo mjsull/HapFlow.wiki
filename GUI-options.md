@@ -2,7 +2,7 @@
 
 ### Create Flows
 
-Selecting "create flow file" will open a menu where the sorted BAM file and VCF file can be selected as well as designating a location to save the Flow file.
+Selecting "create flow file" will open a menu that allows you to create a Flow file using a sorted BAM file and a VCF file. A location to save the Flow file must also be designated. For more details on creating a Flow File please see [creating a flow file](https://github.com/mjsull/HapFlow/wiki/Creating-a-flow-file).
 
 ### Change max. variants
 

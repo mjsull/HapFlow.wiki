@@ -20,18 +20,14 @@ This section describes the workflow for using Hapflow with paired-end Illumina r
 
 % freebayes –F 0.05 –p 10 –f reference.fasta aln.sorted.bam > aln.vcf
 
-**4) Filtering of low quality variant calls may be needed to reduce noise.**
-
-% vcffilter –f "QUAL > 20" aln.vcf > aln.filt.vcf
-
-**5) Launch Hapflow from the UNIX command line or using an executable.**
+**4) Launch Hapflow from the UNIX command line or using an executable.**
 
 % python Hapflow.py
 
-**6) Create the flow file using the sorted BAM and the filtered VCF file.**
+**5) Create the flow file using the sorted BAM and the filtered VCF file.**
 
 File -> Create flow file
 
-**7) Load the flow file.**
+**6) Load the flow file.**
 
 File -> Load flow file

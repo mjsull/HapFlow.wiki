@@ -1,3 +1,5 @@
+## Simluated data from 3 strains of *Clamydia pecorum*
+
 This tutorial will cover the approach for generating BAM and VCF for read data containing three _Chlamydia pecorum_ strains and visualizing the haplotypes with HapFlow. In the tutorial folder are two FASTQ files containing simulated paired-end Illumina reads based on the complete genome of *C. pecorum* E58 at 20x coverage, *C. pecorum* PV3056 at 10x coverage and *C. pecorum* PV787 at 5x coverage mixed together to represent a mixed infection. The FASTQ files are called "mixed\_3strains\_R1.fastq" and "mixed\_3strains\_R2.fastq". Also included in the tutorial folder is a FASTA file of the complete genome _C. pecorum_ W73, which will be used as a reference genome.
 
 1. The BAM file can be created by aligning the simulated Illumina reads against the reference genome, _C. pecorum_ W37 using BWA and Samtools.ÃÂ

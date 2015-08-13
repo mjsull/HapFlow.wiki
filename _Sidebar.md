@@ -12,5 +12,6 @@
   3. [Tutorial 2](https://github.com/mjsull/HapFlow/wiki/Tutorial-2)
 7. [GUI options](https://github.com/mjsull/HapFlow/wiki/GUI-options)
 8. [Command line](https://github.com/mjsull/HapFlow/wiki/Creating-flow-files-from-the-command-line)
+9. [Performance](https://github.com/mjsull/HapFlow/wiki/Performance)
 9. [Flow file format](https://github.com/mjsull/HapFlow/wiki/Flow-file-format)
 10. [FAQ](https://github.com/mjsull/HapFlow/wiki/FAQ)

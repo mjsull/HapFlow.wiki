@@ -4,7 +4,7 @@ The flow format consists of one of each of these lines
 
 chromosome_name - the name of the chromosome reads are aligned to
 
-**'I \<max_var> \<depth_count_3_4> \<depth_count>'**
+**'I \<max_var> \<depth_count_median> \<depth_count>'**
 
 max_var – maximum variations found at a single site
 

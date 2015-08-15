@@ -46,11 +46,11 @@ x – indicates that the bases at this position don't match any called variant o
 
 _ – indicates that variant falls between the two reads of this pair
 
-+ – indicates subsequent variants are on the forward strand
+\+ – indicates subsequent variants are on the forward strand
 
 +s – indicates subsequent variants are on the forward strand and the read starts at the variant
 
-- – indicates that subsequent variants are on the reverse strain
+\- – indicates that subsequent variants are on the reverse strain
 
 -s – indicates that subsequent variants are on the reverse strain and the read starts at the variant
 

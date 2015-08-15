@@ -16,3 +16,5 @@ Each flow consisting of one or more reads is represented as one or more arrows o
 Arrows grouped at the top of the canvas represent the most common variant, the second group of flows represents the second most common variant and so on. The last group represents potential sequencing, alignment or variant calling errors as they have sequence that has not been called as a variant. Information about the sequence of each variant is represented underneath the flows. The allele in the reference is indicated with an asterix (*).
 
 HapFlow attempts to group flows according to consensus, If a flow is in consensus with shared alleles in a previously defined group, it is assigned that group. Otherwise, it is assigned a new group number. (groups indicated by hue).
+
+Finally flows that start or end **on** the vertical line (not before or after) indicate a flow where the variant falls on the first or last base of the reads in the read. This is done because ends of reads are often  misaligned, in particular when the variant is a variable copy number tandem repeat.

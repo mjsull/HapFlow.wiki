@@ -32,8 +32,6 @@ etc.
 
 an (\*) is placed next to the variant present in the reference
 
-Continued on next page….
-
 Finally there is a line for each flow
 
 ' **F pos,flow,group'**

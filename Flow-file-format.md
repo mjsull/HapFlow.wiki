@@ -8,7 +8,7 @@ chromosome_name - the name of the chromosome reads are aligned to
 
 max_var – maximum variations found at a single site
 
-depth_count_median – median read coverage
+depth_count_median – median read coverage at variant sites
 
 depth\_count – maximum read coverage of a variant
 

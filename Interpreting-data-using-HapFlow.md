@@ -7,7 +7,7 @@ Two alleles are present at each of 3 variant sites. The most common allele at ea
 
 ![Sequencing data as flows 2](https://github.com/mjsull/HapFlow/blob/gh-pages/images/complex_diag.png)
 
-===== Paired-end reads
+====Paired-end reads
 **Aligned reads**
 Similar to the first example, two alleles are present at each of 3 variant sites. The most common allele at each site is indicated with a red bar and the least common is indicated with a blue bar. This example differs as it has an (unlikely) arrangement of paired-end reads. Direction is indicated with an arrow on the end of the read, pairs are joined by a dotted black line.
 

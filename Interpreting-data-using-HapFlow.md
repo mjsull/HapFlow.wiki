@@ -7,22 +7,18 @@ Two alleles are present at each of 3 variant sites. The most common allele at ea
 
 ![Sequencing data as flows 2](https://github.com/mjsull/HapFlow/blob/gh-pages/images/complex_diag.png)
 
-**Paired-end reads**
-Similar to the first example, two alleles are present at each of 3 variant sites. The most common allele at each site is indicated with a red bar and the least common is indicated with a blue bar.
+===== Paired-end reads
+**Aligned reads**
+Similar to the first example, two alleles are present at each of 3 variant sites. The most common allele at each site is indicated with a red bar and the least common is indicated with a blue bar. This example differs as it has an (unlikely) arrangement of paired-end reads. Direction is indicated with an arrow on the end of the read, pairs are joined by a dotted black line.
 
-An orange rectangle within the blue bar represents the portion of the genome currently being displayed. Underneath, an orange bar with vertical lines represents where the variants are located within the displayed section of the genome, these lines are extended below and spaced an equal distance apart in the area where the flows are viewed.
-
-Each flow consisting of one or more reads is represented as one or more arrows overlapping each variant line that the reads of the flow align to. Width of the arrow represents the number of reads within that flow. Variants on the same read of a pair are joined by a solid line, variants on different reads of a pair are joined by a dotted line. If a a variant is located between two reads in a pair, read pairs are joined by a straight, black, dotted line. These lines can be toggled on and off using the **"Hide gapped"** and **"Show gapped"** commands in the **View** menu.
-
+**Flows - HapFlow representation of sequence data**
+A blue bar at the top of the screen represents the genome, an orange rectangle within the blue bar represents the portion of the genome currently being displayed. Underneath, an orange bar with vertical lines represents where the variants are located within the displayed section of the genome. These lines are extended below and spaced an equal distance apart in the area where the flows are viewed. At each variant, each flow covering the given variant is represented by an arrow, with the width of the arrow representing the number of reads the flow contains. The arrows representing each flow at adjacent variants are joined by lines, with solid lines representing variants covered by the same read of the flow (e.g. the light green and dark Green flows) and dashed lines representing variants covered by different reads in the pair (e.g. the orange flow). If a variant falls between the pairs of the reads that make up the flow, the two ends of the flow are connected by a straight, black, dotted line (e.g. the pink flow). These lines can be toggled on and off using the **"Hide gapped"** and **"Show gapped"** commands in the **View** menu. Arrows grouped at the top of the canvas represent the most frequently observed allele, the second group of flows represents the second most common allele and so on. Finally, flows that start **on** the vertical line (not before or after) indicate a flow where the variant falls on the first base of the reads in the in the flow (e.g. the dark green flow). This is done because ends of reads are often  misaligned, in particular when the variant is a variable copy number tandem repeat. Likewise, flows that end on the line indicate reads where the variant falls on the last base of a read (Light green). HapFlow attempts to group flows according to consensus, If a flow is in consensus with shared alleles in a previously defined group, it is assigned that group - group number is then used to determine the hue of a flow. For example, the light green flow is in consensus with the dark green flow (and therefore is assigned the same hue).
 
 ![Sequencing data from a mixed-strain Chlamydia infection](http://mjsull.github.io/HapFlow/images/hapflow.png)
 
 **HapFlow representation of paired-end Illumina reads from a mixed strain *Chlamydia* infection.**
 
+Information about the sequence of each variant is represented underneath the flows. The allele in the reference is indicated with an asterix (*).
 
 
-Arrows grouped at the top of the canvas represent the most common variant, the second group of flows represents the second most common variant and so on. The last group represents potential sequencing, alignment or variant calling errors as they have sequence that has not been called as a variant. Information about the sequence of each variant is represented underneath the flows. The allele in the reference is indicated with an asterix (*).
 
-HapFlow attempts to group flows according to consensus, If a flow is in consensus with shared alleles in a previously defined group, it is assigned that group. Otherwise, it is assigned a new group number. (groups indicated by hue).
-
-Finally flows that start or end **on** the vertical line (not before or after) indicate a flow where the variant falls on the first or last base of the reads in the read. This is done because ends of reads are often  misaligned, in particular when the variant is a variable copy number tandem repeat.

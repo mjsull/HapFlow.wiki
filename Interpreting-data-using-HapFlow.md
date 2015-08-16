@@ -1,5 +1,5 @@
 ![Sequencing data as flows](http://mjsull.github.io/HapFlow/images/intro.png)
-**The basics** 
+##### The basics 
 
 The left images shows sequenced reads aligned to a reference genome - the vertical lines to the right of the reads indicate which flow each read was assigned to. The corresponding "flows" are shown in the right image.
 
@@ -7,7 +7,7 @@ Two alleles are present at each of 3 variant sites. The most common allele at ea
 
 ![Sequencing data as flows 2](https://github.com/mjsull/HapFlow/blob/gh-pages/images/complex_diag.png)
 
-====Paired-end reads
+##### Paired-end reads
 **Aligned reads**
 Similar to the first example, two alleles are present at each of 3 variant sites. The most common allele at each site is indicated with a red bar and the least common is indicated with a blue bar. This example differs as it has an (unlikely) arrangement of paired-end reads. Direction is indicated with an arrow on the end of the read, pairs are joined by a dotted black line.
 

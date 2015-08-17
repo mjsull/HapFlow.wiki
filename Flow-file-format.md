@@ -69,10 +69,10 @@ G 7 4 0
 V 50,A,T*
 V 70,G*,C 
 V 100,TAA*,TAATAA
-F 50,+,1,_,-,1,1
-F 50,+s,1,2,2,2
-F 50,+,2,1,-,1,3
-F 70,+,2,2,e,3
+F 50,+,0,_,-,0,1
+F 50,+s,0,1,1,2
+F 50,+,1,0,-,0,3
+F 70,+,1,1,e,3
 ```
 
 Below is a detailed look at each line
@@ -150,14 +150,48 @@ F - line indicator
 
 0 - indicates the allele at position 50 is the most common allele
 
-1 - indicates the allele at position 50 is the second most common allele
+1 - indicates the allele at position 70 is the second most common allele
 
-1 - indicates the allele at position 50 is the second most common allele
+1 - indicates the allele at position 100 is the second most common allele
 
 3 - indicates the number of reads represented by this flow
 
 2 - As this flow contains alleles at variant sites not consistent with previously defined groups it is assigned the next available group number.
 
-```F 50,+,2,1,-,1,4,3```
+```F 50,+,1,0,-,0,4,3```
 
-```F 70,+,2,2,e,1,3```
+F - line identifier
+
+50 - This flow starts at the variant at position 50
+
++ - the first pair of reads in this flow align to the forward strand
+
+1 - indicates the allele at position 50 is the second most common allele
+
+0 - indicates the allele at position 70 is the most common allele
+
+- - the second pair of reads in this flow align to the reverse strand
+
+1 - indicates the allele at position 50 is the second most common allele
+
+4 - indicates the number of reads represented by this flow
+
+3 - As this flow contains alleles at variant sites not consistent with previously defined groups it is assigned the next available group number.
+
+```F 70,+,1,1,e,1,3```
+
+F - line indicator
+
+70 - This flow starts at the variant at position 70
+
++ - the first pair of reads in this flow align to the forward strand.
+
+1 - indicates the allele at position 70 is the second most common allele
+
+1 - indicates the allele at position 100 is the second most common allele
+
+e - indicates the allele at position 100 falls on the last base(s) of this read
+
+1 - indicates the number of reads represented by this flow
+
+3 - As this flow contains alleles at all variant sites are consistent with previously defined groups it is assigned that groups number.

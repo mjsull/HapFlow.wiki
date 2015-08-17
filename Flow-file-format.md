@@ -138,7 +138,7 @@ The third variant is at position 100 in the reference, called alleles at this si
 
 **3** - indicates the number of reads represented by this flow
 
-**1** - As there are no previously defined groups the first flow is assigned to group 1
+**1** - As there are no previously defined groups, the first flow is assigned to group 1
 
 ```F 50,+s,0,1,1,3,2```
 
@@ -158,7 +158,7 @@ The third variant is at position 100 in the reference, called alleles at this si
 
 **3** - indicates the number of reads represented by this flow
 
-**2** - As this flow contains alleles at variant sites not consistent with previously defined groups it is assigned the next available group number.
+**2** - As this flow contains an allele at variant site not consistent with a previously defined group it is assigned the next available group number.
 
 ```F 50,+,1,0,-,0,4,3```
 
@@ -180,7 +180,7 @@ The third variant is at position 100 in the reference, called alleles at this si
 
 **4** - indicates the number of reads represented by this flow
 
-**3** - As this flow contains alleles at variant sites not consistent with previously defined groups it is assigned the next available group number.
+**3** - As this flow contains an allele at a variant site not consistent with a previously defined group it is assigned the next available group number.
 
 ```F 70,+,1,1,e,1,3```
 
@@ -200,4 +200,4 @@ The third variant is at position 100 in the reference, called alleles at this si
 
 **1** - indicates the number of reads represented by this flow
 
-**3** - As this flow contains alleles at all variant sites are consistent with previously defined groups it is assigned that groups number.
+**3** - As alleles at all common variant sites are consistent with a previously defined group, it is assigned that groups number.

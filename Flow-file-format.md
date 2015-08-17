@@ -122,76 +122,82 @@ The third variant is at position 100 in the reference, called alleles at this si
 
 **The pink flow**
 
-F - line identifier
+**F** - line identifier
 
-50 - The first variant of this flow is at position  50
+**50** - The first variant of this flow is at position  50
 
-\+ - the first pair of reads in this flow align to the forward strand
+**\+** - the first pair of reads in this flow align to the forward strand
 
-0 - indicates the allele at position 50 is the most common allele
+**0** - indicates the allele at position 50 is the most common allele
 
-_ - indicates the allele at position 70 is not covered by the read pair
+**_** - indicates the allele at position 70 is not covered by the read pair
 
-\- - the second pair of reads in this flow align to the reverse strand
+**\-** - the second pair of reads in this flow align to the reverse strand
 
-0 - indicates the allele at position 100 is the most common allele
+**0** - indicates the allele at position 100 is the most common allele
 
-3 - indicates the number of reads represented by this flow
+**3** - indicates the number of reads represented by this flow
 
-1 - As there are no previously defined groups the first flow is assigned to group 1
+**1** - As there are no previously defined groups the first flow is assigned to group 1
 
 ```F 50,+s,0,1,1,3,2```
 
-F - line indicator
+**Dark green flow**
 
-50 - The first variant of this flow is at position  50
+**F** - line indicator
 
-\+s - the first pair of reads in this flow align to the forward strand. The variant falls on the first base of each read.
+**50** - The first variant of this flow is at position  50
 
-0 - indicates the allele at position 50 is the most common allele
+**\+s** - the first pair of reads in this flow align to the forward strand. The variant falls on the first base of each read.
 
-1 - indicates the allele at position 70 is the second most common allele
+**0** - indicates the allele at position 50 is the most common allele
 
-1 - indicates the allele at position 100 is the second most common allele
+**1** - indicates the allele at position 70 is the second most common allele
 
-3 - indicates the number of reads represented by this flow
+**1** - indicates the allele at position 100 is the second most common allele
 
-2 - As this flow contains alleles at variant sites not consistent with previously defined groups it is assigned the next available group number.
+**3** - indicates the number of reads represented by this flow
+
+**2** - As this flow contains alleles at variant sites not consistent with previously defined groups it is assigned the next available group number.
 
 ```F 50,+,1,0,-,0,4,3```
 
-F - line identifier
+**Orange flow**
 
-50 - The first variant of this flow is at position  50
+**F** - line identifier
 
-\+ - the first pair of reads in this flow align to the forward strand
+**50** - The first variant of this flow is at position  50
 
-1 - indicates the allele at position 50 is the second most common allele
+**\+** - the first pair of reads in this flow align to the forward strand
 
-0 - indicates the allele at position 70 is the most common allele
+**1** - indicates the allele at position 50 is the second most common allele
 
-- - the second pair of reads in this flow align to the reverse strand
+**0** - indicates the allele at position 70 is the most common allele
 
-1 - indicates the allele at position 50 is the second most common allele
+**\-** - the second pair of reads in this flow align to the reverse strand
 
-4 - indicates the number of reads represented by this flow
+**1** - indicates the allele at position 50 is the second most common allele
 
-3 - As this flow contains alleles at variant sites not consistent with previously defined groups it is assigned the next available group number.
+**4** - indicates the number of reads represented by this flow
+
+**3** - As this flow contains alleles at variant sites not consistent with previously defined groups it is assigned the next available group number.
 
 ```F 70,+,1,1,e,1,3```
 
-F - line indicator
+**Light green flow**
 
-70 - The first variant of this flow is at position 70
+**F** - line indicator
 
-\+ - the first pair of reads in this flow align to the forward strand.
+**70** - The first variant of this flow is at position 70
 
-1 - indicates the allele at position 70 is the second most common allele
+**\+** - the first pair of reads in this flow align to the forward strand.
 
-1 - indicates the allele at position 100 is the second most common allele
+**1** - indicates the allele at position 70 is the second most common allele
 
-e - indicates the allele at position 100 falls on the last base(s) of this read
+**1** - indicates the allele at position 100 is the second most common allele
 
-1 - indicates the number of reads represented by this flow
+**e** - indicates the allele at position 100 falls on the last base(s) of this read
 
-3 - As this flow contains alleles at all variant sites are consistent with previously defined groups it is assigned that groups number.
+**1** - indicates the number of reads represented by this flow
+
+**3** - As this flow contains alleles at all variant sites are consistent with previously defined groups it is assigned that groups number.

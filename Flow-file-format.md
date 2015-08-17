@@ -55,3 +55,22 @@ _ – indicates that variant falls between the two reads of this pair
 -s – indicates that subsequent variants are on the reverse strain and the read starts at the variant
 
 e – indicates read ends on last variant
+
+![](https://github.com/mjsull/HapFlow/raw/gh-pages/images/complex_diag.png)
+
+**Example read alignments and flow representation**
+
+Flow file
+
+```
+C fake_chromosome
+I 2 10 11
+G 7 4 0
+V 50,A,T*
+V 70,G*,C 
+V 100,TAA*,TAATAA
+F 50,+,1,_,-,1,1
+F 50,+s,1,2,2,2
+F 50,+,2,1,-,1,3
+F 70,+,2,2,e,3
+'''

@@ -34,13 +34,15 @@ an (\*) is placed next to the variant present in the reference
 
 Finally there is a line for each flow
 
-' **F pos,flow,group'**
+' **F pos,flow,count,group'**
 
 pos – start position of the flow
 
 flow – consists of a string of digit and symbols separated by commas
 
-digit – 1 indicates the most common variant is found at this position, 2 indicates the second etc.
+count - number of reads in flow
+
+digit – 0 indicates the most common variant is found at this position, 1 indicates the second, 2 indicates the third etc.
 
 x – indicates that the bases at this position don't match any called variant or the reference base
 
@@ -115,10 +117,47 @@ The second Variant is at position 70 in the reference, called alleles at this si
 
 The third Variant is at position 100 in the reference, called alleles at this site are TAA (most common) and TAATAA, TAA (second most common) is the allele in the reference genome.
 
-```F 50,+,1,_,-,1,1```
 
-```F 50,+s,1,2,2,2```
+```F 50,+,0,_,-,0,3,1```
 
-```F 50,+,2,1,-,1,3```
+**The pink flow**
 
-```F 70,+,2,2,e,3```
+F - line identifier
+
+50 - This flow starts at the variant at position 50
+
++ - the first pair of reads in this flow align to the forward strand
+
+0 - indicates the allele at position 50 is the most common allele
+
+_ - indicates the allele at position 70 is not covered by the read pair
+
+- - the second pair of reads in this flow align to the reverse strand
+
+0 - indicates the allele at position 100 is the most common allele
+
+3 - indicates the number of reads represented by this flow
+
+1 - As there are no previously defined groups the first flow is assigned to group 1
+
+```F 50,+s,0,1,1,3,2```
+
+F - line indicator
+
+50 - This flow starts at the variant at position 50
+
++s - the first pair of reads in this flow align to the forward strand. The variant falls on the first base of each read.
+
+0 - indicates the allele at position 50 is the most common allele
+
+1 - indicates the allele at position 50 is the second most common allele
+
+1 - indicates the allele at position 50 is the second most common allele
+
+3 - indicates the number of reads represented by this flow
+
+2 - As this flow contains alleles at variant sites not consistent with previously defined groups it is assigned the next available group number.
+
+```F 50,+,2,1,-,1,4,3```
+
+```F 70,+,2,2,e,1,3```

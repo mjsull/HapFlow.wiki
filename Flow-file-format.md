@@ -76,26 +76,49 @@ F 70,+,2,2,e,3
 Below is a detailed look at each line
 
 ```C fake_chromosome```
+
 C - line identifier
 
 fake_chromosome - The name of the reference.
+
 ```I 2 10 11```
+
 I - line identifier
+
 2 - The maximum number of variants at any position
+
 10 - The median read coverage of all variants
+
 11 - The maximum read coverage of all variants
+
 ```G 7 4 0```
+
 G - line identifier
+
 7 - Maximum reads assigned to the most common allele at any position
+
 4 - Maximum reads assigned to the second most common allele at any position
+
 0 - Maximum reads with an allele not identified in the VCF file at any position
+
 ```V 50,A,T*```
-The first Variant is at position 50 in the reference, called alleles at this site are A (most common) and T (second most common). T is the allele in the reference genome.
+
+The first Variant is at position 50 in the reference, called alleles at this site are A (most common) and T 
+(second most common). T is the allele in the reference genome.
+
 ```V 70,G*,C```
-The second Variant is at position 70 in the reference, called alleles at this site are G (most common) and C (second most common). G is the allele in the reference genome.
+
+The second Variant is at position 70 in the reference, called alleles at this site are G (most common) and C 
+(second most common). G is the allele in the reference genome.
+
 ```V 100,TAA*,TAATAA```
+
 The third Variant is at position 100 in the reference, called alleles at this site are TAA (most common) and TAATAA, TAA (second most common) is the allele in the reference genome.
+
 ```F 50,+,1,_,-,1,1```
+
 ```F 50,+s,1,2,2,2```
+
 ```F 50,+,2,1,-,1,3```
+
 ```F 70,+,2,2,e,3```

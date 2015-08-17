@@ -105,17 +105,17 @@ G - line identifier
 
 ```V 50,A,T*```
 
-The first Variant is at position 50 in the reference, called alleles at this site are A (most common) and T 
+The first variant is at position 50 in the reference, called alleles at this site are A (most common) and T 
 (second most common). T is the allele in the reference genome.
 
 ```V 70,G*,C```
 
-The second Variant is at position 70 in the reference, called alleles at this site are G (most common) and C 
+The second variant is at position 70 in the reference, called alleles at this site are G (most common) and C 
 (second most common). G is the allele in the reference genome.
 
 ```V 100,TAA*,TAATAA```
 
-The third Variant is at position 100 in the reference, called alleles at this site are TAA (most common) and TAATAA, TAA (second most common) is the allele in the reference genome.
+The third variant is at position 100 in the reference, called alleles at this site are TAA (most common) and TAATAA, TAA (second most common) is the allele in the reference genome.
 
 
 ```F 50,+,0,_,-,0,3,1```
@@ -124,15 +124,15 @@ The third Variant is at position 100 in the reference, called alleles at this si
 
 F - line identifier
 
-50 - This flow starts at the variant at position 50
+50 - The first variant of this flow is at position  50
 
-+ - the first pair of reads in this flow align to the forward strand
+\+ - the first pair of reads in this flow align to the forward strand
 
 0 - indicates the allele at position 50 is the most common allele
 
 _ - indicates the allele at position 70 is not covered by the read pair
 
-- - the second pair of reads in this flow align to the reverse strand
+\- - the second pair of reads in this flow align to the reverse strand
 
 0 - indicates the allele at position 100 is the most common allele
 
@@ -144,9 +144,9 @@ _ - indicates the allele at position 70 is not covered by the read pair
 
 F - line indicator
 
-50 - This flow starts at the variant at position 50
+50 - The first variant of this flow is at position  50
 
-+s - the first pair of reads in this flow align to the forward strand. The variant falls on the first base of each read.
+\+s - the first pair of reads in this flow align to the forward strand. The variant falls on the first base of each read.
 
 0 - indicates the allele at position 50 is the most common allele
 
@@ -162,9 +162,9 @@ F - line indicator
 
 F - line identifier
 
-50 - This flow starts at the variant at position 50
+50 - The first variant of this flow is at position  50
 
-+ - the first pair of reads in this flow align to the forward strand
+\+ - the first pair of reads in this flow align to the forward strand
 
 1 - indicates the allele at position 50 is the second most common allele
 
@@ -182,9 +182,9 @@ F - line identifier
 
 F - line indicator
 
-70 - This flow starts at the variant at position 70
+70 - The first variant of this flow is at position 70
 
-+ - the first pair of reads in this flow align to the forward strand.
+\+ - the first pair of reads in this flow align to the forward strand.
 
 1 - indicates the allele at position 70 is the second most common allele
 
